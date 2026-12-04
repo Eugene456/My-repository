@@ -31,7 +31,7 @@ jobs:
           echo "GITHUB_ACTIONS is ${{ env.GITHUB_ACTIONS }}"
       - name: Show current branch and repository
         run: |
-          echo "Current branch ${{ github.ref }}"
+          echo "Current branch ${{ github.head_ref }}"
           echo "Current repository ${{ github.repository }}"
       - name: Show current event
         run:
